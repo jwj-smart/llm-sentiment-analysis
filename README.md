@@ -1,0 +1,1 @@
+Project to demonstrate llm sentiment analysis built with Google GenAI API
